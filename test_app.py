@@ -22,7 +22,12 @@ class TestBusinessCalculations(unittest.TestCase):
     def test_invalid_discount_is_rejected(self):
         with self.assertRaises(ValueError):
             apply_discount(100, 120)
+            
+    def test_discount_boundaries(self):
+    
+        self.assertEqual(apply_discount(100,0), 100)
 
+        self.assertEqual(apply_discount(100,100), 0)
 
 if __name__ == "__main__":
     unittest.main()
