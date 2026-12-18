@@ -23,11 +23,11 @@ class TestBusinessCalculations(unittest.TestCase):
         with self.assertRaises(ValueError):
             apply_discount(100, 120)
             
-def test_discount_boundaries(self):
+    def test_discount_boundaries(self):
     
-self.assertEqual(apply_discount(100,0), 100)
+        self.assertEqual(apply_discount(100,0), 100)
 
-self.assertEqual(apply_discount(100,100), 0)
+        self.assertEqual(apply_discount(100,100), 0)
 
 if __name__ == "__main__":
     unittest.main()
